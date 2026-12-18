@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kishore Challapalli</title>
-<meta name="description" content="Rust and Solana engineer. Anchor programs, wallet and payment backends. Two dApps on the Solana Mobile dApp Store.">
+<meta name="description" content="Rust Backend Engineer building asynchronous services and AI infrastructure with Rust, Axum, Tokio, PostgreSQL, and Redis.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;1,8..60,400&display=swap" rel="stylesheet">
@@ -218,15 +218,15 @@
     <nav>
       <a href="#work">Work</a>
       <a href="#projects">Projects</a>
-      <a href="#tools">Tools</a>
+      <a href="#open-source">Open source</a>
+      <a href="#skills">Skills</a>
       <a href="#contact">Contact</a>
     </nav>
   </header>
 
   <section id="about" aria-label="About">
-    <p>Three years at Straw Hat Labs on wallet and payment backends — Rust, Axum, Tokio, SQLx, PostgreSQL. On the Solana side: Anchor programs, wallet integration, transaction handling, two dApps shipped to the Mobile dApp Store.</p>
-    <p>Last year I built Wallet Sentinel. It scores every token in a Solana wallet for spam and scam risk, and catches address poisoning. On the test wallet in the demo, 22 of 24 tokens were junk.</p>
-    <p>Open to Solana developer and Rust backend roles.</p>
+    <p>Rust Backend Engineer with 3+ years of experience building backend services and working on AI infrastructure. I develop APIs and asynchronous services with Rust, Axum, and Tokio, backed by PostgreSQL and Redis.</p>
+    <p>My work also spans context retrieval, RAG pipelines, MCP integrations, and connecting Rust services with Python-based components, alongside Web3 applications and Solana.</p>
   </section>
 
   <section id="work">
@@ -234,16 +234,29 @@
 
     <div class="entry">
       <div class="row">
-        <h3>Straw Hat Labs</h3>
-        <span class="when">Aug 2023 — Apr 2026</span>
+        <h3>Founding Rust Engineer &mdash; Cosavu</h3>
+        <span class="when">Jan 2026 — Oct 2026</span>
       </div>
-      <p class="tech">Bengaluru &middot; Rust, Axum, Tokio, SQLx, Solana, Anchor, PostgreSQL, Redis</p>
+      <p class="tech">Rust, Axum, Tokio, SQLx, AI infrastructure</p>
       <ul>
-        <li>Built wallet and payment backends in Rust — account creation, transaction execution, balance tracking, auth.</li>
-        <li>Wrote Anchor programs for on-chain logic and handled wallet connections, transaction signing and lifecycle with Web3.js.</li>
-        <li>PostgreSQL schemas, query optimisation, Redis caching. Cut latency by 25–30%.</li>
-        <li>Async APIs and background workers with Axum and Tokio. JWT auth, RBAC, rate limiting, validation.</li>
-        <li>Real-time systems with WebSockets. Docker, CI/CD, production debugging.</li>
+        <li>Developed backend services for an AI infrastructure platform and implemented Context API endpoints for submitting, retrieving, and managing contextual data.</li>
+        <li>Built Context API benchmarks and tested concurrent workloads to measure response times and identify performance bottlenecks.</li>
+        <li>Worked on Context API integration with JEV, context retrieval, and graph-based data processing.</li>
+        <li>Integrated RAG pipelines, MCP, and Python-based components with Rust backend services.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="row">
+        <h3>Backend Developer &mdash; StrawHat Labs</h3>
+        <span class="when">Mar 2023 — Dec 2025</span>
+      </div>
+      <p class="tech">Bengaluru, India (Remote) &middot; Rust, Axum, Tokio, Solana</p>
+      <ul>
+        <li>Developed Rust services for Web3 applications, including wallet management and transaction workflows; implemented wallet creation at login, authentication, and Solana transaction signing.</li>
+        <li>Built REST and GraphQL APIs using Rust, Node.js, and FastAPI, with WebSockets for real-time communication.</li>
+        <li>Improved backend response times by 25–30% through PostgreSQL query optimization and Redis caching.</li>
+        <li>Handled asynchronous tasks and concurrent requests for blockchain services, and integrated RAG pipelines, AI agents, and MCP tools with Rust and Python components.</li>
       </ul>
     </div>
   </section>
@@ -252,69 +265,70 @@
     <h2>Projects</h2>
 
     <div class="entry">
-      <div class="row"><h3>Wallet Sentinel</h3></div>
-      <p class="tech">Rust, Axum, Helius, Next.js &mdash; <a href="https://wallet-sentinel-two.vercel.app">demo</a> &nbsp; <a href="https://github.com/saikishore222/wallet-sentinel">github</a></p>
-      <p>Solana wallet explorers show balances but don't tell you which tokens are bait. Wallet Sentinel scores every token in a wallet for spam and scam risk. It also detects address poisoning — when someone sends you a token from an address designed to look like one you've used before. On the test wallet: 22 of 24 tokens unverified, 17 dust, 2 sitting at 10k+ as bait.</p>
-    </div>
-
-    <div class="entry">
-      <div class="row"><h3>Anchor programs suite</h3></div>
-      <p class="tech">Rust, Anchor, SPL tokens</p>
-      <p>Escrow, vault, voting, and flash loan programs in Anchor. PDAs, CPIs, access control, full SPL token lifecycle. Each program has test coverage including the failure cases, not just the happy path.</p>
+      <div class="row"><h3>Solana Trading Backend</h3></div>
+      <p class="tech">Rust, Solana, PostgreSQL</p>
+      <p>Built services for Solana wallet monitoring, swap execution through Jupiter APIs, and transaction reconciliation. Implemented transaction lifecycle tracking with validation, retries, and failure recovery. <span class="badge">Jupiter Hackathon winner, Hyderabad</span></p>
     </div>
 
     <div class="entry">
       <div class="row"><h3>TrustME</h3></div>
-      <p class="tech">Anchor, Solana, Flutter &mdash; Solana Mobile dApp Store</p>
-      <p>A dApp live on the Solana Mobile dApp Store. Anchor programs for on-chain logic and validation. Wallet connections, transaction signing, confirmation, error handling. Backend APIs and a Flutter app on top.</p>
+      <p class="tech">Rust, Anchor, Solana, Flutter, RAG, vector search</p>
+      <p>Built an AI-based contact recommendation feature using embeddings, vector search, and RAG to retrieve relevant context and suggest people to collaborate with. Also worked on the mobile dApp, Anchor programs, wallet authentication, and transaction signing.</p>
     </div>
 
     <div class="entry">
       <div class="row"><h3>EazySplyt</h3></div>
-      <p class="tech">Solana, Web3.js, Flutter &mdash; Solana Mobile dApp Store</p>
-      <p>Split payments between wallets, on Solana. Also live on the Mobile dApp Store. Wallet-based payments and transaction handling tuned to stay responsive on a phone.</p>
+      <p class="tech">Rust, Solana</p>
+      <p>Developed the backend for a decentralized group expense-splitting application, enabling members to settle payments from their own wallets without the application holding user funds or private keys.</p>
     </div>
-
-    <div class="entry">
-      <div class="row"><h3>Solana trading backend</h3></div>
-      <p class="tech">Solana RPC, Jupiter APIs, Node.js</p>
-      <p>Backend for swap execution and wallet monitoring built on the Jupiter APIs. Transaction lifecycle, validation, retry on failure. <span class="badge">Won Jupiter Hackathon, Hyderabad</span></p>
-    </div>
-
-    <div class="entry">
-      <div class="row"><h3>Summer of Bitcoin</h3></div>
-      <p class="tech">Rust, Bitcoin Dev Kit (BDK)</p>
-      <p>Bitcoin wallet internship during college. Transaction creation, UTXO management, wallet sync in Rust. First serious Rust codebase.</p>
-    </div>
-
   </section>
 
-  <section id="tools">
-    <h2>Tools</h2>
+  <section id="open-source">
+    <h2>Open Source</h2>
+    <div class="entry">
+      <div class="row"><h3>Anchor Framework</h3><span class="when">2 merged pull requests</span></div>
+      <p>Updated Anchor CLI to redact secrets from cluster URLs printed during deployment and key synchronization (PR <a href="https://github.com/otter-sec/anchor/pull/5061">#5061</a>). Fixed <code>anchor keygen new --silent</code> so seed phrases and progress messages are not exposed, with unit tests (PR <a href="https://github.com/otter-sec/anchor/pull/5080">#5080</a>).</p>
+    </div>
+    <div class="entry">
+      <div class="row"><h3>Blueshift sbpf-linker</h3><span class="when">Merged <a href="https://github.com/blueshift-gg/sbpf-linker/pull/81">PR #81</a></span></div>
+      <p>Changed overlapping stack argument validation from a warning to a compilation error and added a compile-fail test.</p>
+    </div>
+    <div class="entry">
+      <div class="row"><h3>Summer of Bitcoin &mdash; Bitcoin Dev Kit</h3><span class="when">Nov 2022 — Feb 2023</span></div>
+      <p>Contributed to BDK by improving Rust test coverage and wallet-related functionality through refactoring and testing.</p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Technical Skills</h2>
     <dl>
       <div class="srow">
-        <dt>Solana</dt>
-        <dd>Anchor, PDAs, CPIs, SPL tokens, Web3.js, wallet integration, transaction lifecycle</dd>
+        <dt>Languages</dt>
+        <dd>Rust, Python, TypeScript</dd>
       </div>
       <div class="srow">
         <dt>Rust</dt>
-        <dd>Axum, Tokio, SQLx, async/await, traits, ownership, error handling</dd>
+        <dd>Tokio, Axum, SQLx, Cargo, async/await, ownership, concurrency</dd>
       </div>
       <div class="srow">
         <dt>Backend</dt>
-        <dd>REST, WebSockets, JWT, RBAC, rate limiting, Node.js, Express, FastAPI</dd>
+        <dd>REST APIs, GraphQL, gRPC, WebSockets, microservices, JWT/RBAC</dd>
       </div>
       <div class="srow">
         <dt>Data</dt>
-        <dd>PostgreSQL, Redis, MongoDB</dd>
+        <dd>PostgreSQL, MySQL, SQLite, Redis, MongoDB</dd>
       </div>
       <div class="srow">
-        <dt>Infra</dt>
-        <dd>Docker, GitHub Actions, CI/CD, Nginx, Linux</dd>
+        <dt>Blockchain</dt>
+        <dd>Solana, Anchor, Bitcoin Development Kit (BDK)</dd>
       </div>
       <div class="srow">
-        <dt>Also</dt>
-        <dd>TypeScript, JavaScript, Python</dd>
+        <dt>AI</dt>
+        <dd>RAG, MCP, AI agents, embeddings, vector search, OpenAI API, Claude API</dd>
+      </div>
+      <div class="srow">
+        <dt>Tools</dt>
+        <dd>Docker, GitHub Actions, CI/CD</dd>
       </div>
     </dl>
   </section>
@@ -323,19 +337,18 @@
     <h2>Education</h2>
     <div class="row">
       <h3>B.Tech CS &mdash; RGUKT Nuzvid</h3>
-      <span class="when">2019 – 2023</span>
+      <span class="when">2019 – 2023 &middot; CGPA 8.8/10</span>
     </div>
   </section>
 
   <section id="contact">
     <h2>Contact</h2>
-    <p>Open to Solana and Rust backend roles.</p>
     <ul class="clist">
       <li>
         <a href="mailto:saikishore.chsk@gmail.com">saikishore.chsk@gmail.com</a>
         <button class="copybtn" type="button" id="copyBtn">Copy</button>
       </li>
-      <li><a href="https://x.com/krishna_murthyy">@krishna_murthyy</a> on X</li>
+      <li><a href="tel:+919346557938">+91 9346557938</a></li>
       <li><a href="https://github.com/saikishore222">github.com/saikishore222</a></li>
       <li><a href="https://www.linkedin.com/in/challapalli-sai-krishna-kishore-ab3a1419a/">LinkedIn</a></li>
     </ul>
